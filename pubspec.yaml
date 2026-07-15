@@ -1,0 +1,34 @@
+name: meech_linux
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.4 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  path_provider: ^2.1.5
+  permission_handler: ^12.0.1
+  archive: ^4.0.7
+  process_run: ^1.2.4
+  flutter_pty: ^0.4.2
+  http: ^1.5.0
+  
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  
+  assets:
+    - assets/scripts/
+    - assets/rootfs/
+    - assets/proot/
+    - assets/busybox/
